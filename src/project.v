@@ -19,14 +19,14 @@ module tt_um_example (
   // All output pins must be assigned. If not used, assign to 0.
     assign uio_out = 0
     assign uio_oe = 0
-    assign uo_out[0] = ~(~ui_in[0] & ~ui_in[1] & ~ui_in[2]); 
-    assign uo_out[1] = ~(~ui_in[0] & ~ui_in[1] & ui_in[2]); 
-    assign uo_out[2] = ~(~ui_in[0] & ui_in[1] & ~ui_in[2]); 
-    assign uo_out[3] = ~(~ui_in[0] & ui_in[1] & ui_in[2]); 
-    assign uo_out[4] = ~(ui_in[0] & ~ui_in[1] & ~ui_in[2]); 
-    assign uo_out[5] = ~(ui_in[0] & ~ui_in[1] & ui_in[2]); 
-    assign uo_out[6] = ~(ui_in[0] & ui_in[1] & ~ui_in[2]); 
-    assign uo_out[7] = ~(ui_in[0] & ui_in[1] & ui_in[2]); 
+    assign uo_out[0] = ~(~ui_in[2] & ~ui_in[1] & ~ui_in[0]); 
+    assign uo_out[1] = ~(~ui_in[2] & ~ui_in[1] & ui_in[0]); 
+    assign uo_out[2] = ~(~ui_in[2] & ui_in[1] & ~ui_in[0]); 
+    assign uo_out[3] = ~(~ui_in[2] & ui_in[1] & ui_in[0]); 
+    assign uo_out[4] = ~(ui_in[2] & ~ui_in[1] & ~ui_in[0]); 
+    assign uo_out[5] = ~(ui_in[2] & ~ui_in[1] & ui_in[0]); 
+    assign uo_out[6] = ~(ui_in[2] & ui_in[1] & ~ui_in[0]); 
+    assign uo_out[7] = ~(ui_in[2] & ui_in[1] & ui_in[0]); 
 
   // List all unused inputs to prevent warnings
     wire _unused = &{ena, clk, rst_n, uio_in[7:0], ui_in[7:3], 1'b0};
